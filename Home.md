@@ -30,4 +30,4 @@ NHMicro微服务架构中交互层和dao层不含有业务属性，需求变更�
 
 NHMicro微服务架构是Java技术栈中的虚拟机，一次脚本编写到处复用。
 
-
+![](http://img.blog.csdn.net/20170619133902034?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvdGhldGhlZmlnaHRlcg==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center)
