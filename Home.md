@@ -4,7 +4,7 @@ MVC框架的缺点
 业务代码与MVC技术栈深度耦合，某层技术框架升级，导致整体服务不可复用。
 由于代码分散，支持版本化成本很高。
 
-
+![](http://img.blog.csdn.net/20170619134139882?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvdGhldGhlZmlnaHRlcg==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center)
 
 脚本化微服务(NHMicro开源框架)实现MVC反模式
 Controller层改造
@@ -16,7 +16,7 @@ uService层功能代码脚本化，脚本化有利于快速调整调用流程，
 Dao层改造
 
 统一封装Dao（NHMicro开源框架已经提供Dao封装），基于Spring-jdbcTemplate封装统一Dao。
-
+![](http://img.blog.csdn.net/20170619134717174?watermark/2/text/aHR0cDovL2Jsb2cuY3Nkbi5uZXQvdGhldGhlZmlnaHRlcg==/font/5a6L5L2T/fontsize/400/fill/I0JBQkFCMA==/dissolve/70/gravity/Center)
 
 
 脚本化微服务(NHMicro开源框架)-实现技术栈中的虚拟机
